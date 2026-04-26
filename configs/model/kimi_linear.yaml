@@ -1,0 +1,8 @@
+name: kimi_linear
+hybrid_pattern: "kda_kda_kda_mla"
+kda_dim: 64
+full_mla_dim: 128
+num_layers: 12
+num_heads: 12
+embed_dim: 768
+mlp_ratio: 4.0

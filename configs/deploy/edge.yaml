@@ -1,0 +1,10 @@
+host: "0.0.0.0"
+port: 8000
+mode: "balanced"
+workers: 1
+qttt_steps: 1
+enable_engram: true
+enable_vrlm: false
+max_batch_size: 32
+timeout: 30.0
+model_checkpoint: "checkpoints/finetune/best.pth"

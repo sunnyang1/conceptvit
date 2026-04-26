@@ -1,0 +1,61 @@
+GB/T 7714-2015 格式参考文献列表
+=====================================
+
+[1]	CHOROMANSKI K, LIKHOSHERSTOV V, DOHAN D, et al. Rethinking attention with performers[C]//Proceedings of the International Conference on Learning Representations (ICLR). 2021.
+
+[2]	CHENG S, et al. LaSt-ViT: Frequency-aware selective aggregation for vision transformers[C]//Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2026. (To appear)
+
+[3]	DEEPSEEK-AI. DeepSeek-V2: A strong, economical, and efficient mixture-of-experts language model[J/OL]. arXiv:2405.04434, 2024. (论文提出 Multi-head Latent Attention, MLA)
+
+[4]	DENG J, DONG W, SOCHER R, et al. ImageNet: A large-scale hierarchical image database[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR). 2009: 248-255.
+
+[5]	DOSOVITSKIY A, BEYER L, KOLESNIKOV A, et al. An image is worth 16x16 words: Transformers for image recognition at scale[C]//Proceedings of the International Conference on Learning Representations (ICLR). 2021.
+
+[6]	FEDUS W, ZOPH B, SHAZEER N. Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity[J]. Journal of Machine Learning Research (JMLR), 2022, 23(120): 1-39.
+
+[7]	GRAVES A, WAYNE G, DANIHELKA I. Neural Turing Machines[J/OL]. arXiv preprint arXiv:1410.5401, 2014.
+
+[8]	HE K, ZHANG X, REN S, et al. Deep residual learning for image recognition[C]//Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR). 2016: 770-778.
+
+[9]	HE K, CHEN X, XIE S, et al. Masked autoencoders are scalable vision learners[C]//Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR). 2022: 16000-16009.
+
+[10]	JORDAN K, JIN Y, BOZA V, et al. Muon: An optimizer for hidden layers in neural networks[EB/OL]. 2024. https://kellerjordan.github.io/posts/muon/
+
+[11]	KATHAROPOULOS A, VYAS A, PAPPAS N, et al. Transformers are RNNs: Fast autoregressive transformers with linear attention[C]//Proceedings of the International Conference on Machine Learning (ICML). 2020: 5156-5165.
+
+[12]	KIMI TEAM. Kimi Linear: An expressive, efficient attention architecture[J/OL]. arXiv:2510.26692, 2025.
+
+[13]	KRAUSE J, STARK M, DENG J, et al. 3D object representations for fine-grained categorization[C]//Proceedings of the IEEE International Conference on Computer Vision Workshops (ICCVW). 2013: 554-561.
+
+[14]	LIU S, NILES-WEED J, RAZAVIAN N, et al. TTT-MLP: Test-time training with multi-layer perceptron[C]//Advances in Neural Information Processing Systems (NeurIPS). 2023, 36.
+
+[15]	LIU Z, LIN Y, CAO Y, et al. Swin transformer: Hierarchical vision transformer using shifted windows[C]//Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV). 2021: 10012-10022.
+
+[16]	RaBitQ. RaBitQ: Quantizing high-dimensional vectors with a theoretical error bound for approximate nearest neighbor search[J/OL]. arXiv:2405.12497, 2024.
+
+[17]	RADFORD A, KIM J W, HALLACY C, et al. Learning transferable visual models from natural language supervision[C]//Proceedings of the International Conference on Machine Learning (ICML). 2021: 8748-8763.
+
+[18]	RIQUELME C, PUIGCERVER J, MUSTAFA B, et al. Scaling vision with sparse mixture of experts[C]//Advances in Neural Information Processing Systems (NeurIPS). 2021, 34: 8583-8595.
+
+[19]	RLM. RLM: Reinforcement learning for model optimization[R/OL]. 2024. (Technical report, source to be confirmed)
+
+[20]	SHAZEER N, MIRGHASEMI A, MAZIARZ K, et al. Outrageously large neural networks: The sparsely-gated mixture-of-experts layer[C]//Proceedings of the International Conference on Learning Representations (ICLR). 2017.
+
+[21]	SU J. 流式 Muon: Streaming power iteration for optimizer states[EB/OL]. 2024. (中文技术博客, 苏剑林. Muon 优化器的流式扩展)
+
+[22]	SUKHBAATAR S, WESTON J, FERGUS R, et al. End-to-end memory networks[C]//Advances in Neural Information Processing Systems (NeurIPS). 2015, 28: 2440-2448.
+
+[23]	SUN Y, WANG X, LIU Z, et al. Test-time training with self-supervision for generalization under distribution shifts[C]//Proceedings of the International Conference on Machine Learning (ICML). 2020: 9229-9248.
+
+[24]	TOUVRON H, CORD M, DOUZE M, et al. Training data-efficient image transformers and distillation through attention[C]//Proceedings of the International Conference on Machine Learning (ICML). 2021: 10347-10357.
+
+[25]	VASWANI A, SHAZEER N, PARMAR N, et al. Attention is all you need[C]//Advances in Neural Information Processing Systems (NeurIPS). 2017, 30: 5998-6008.
+
+[26]	VRLM. vRLM: Vision reinforcement learning model[R/OL]. 2024. (Technical report, visual adaptation of RLM, source to be confirmed)
+
+[27]	WAH C, BRANSON S, WELINDER P, et al. The Caltech-UCSD Birds-200-2011 Dataset[R]. California Institute of Technology, 2011: CNS-TR-2011-001.
+
+=====================================
+共计 27 条参考文献
+按作者姓氏字母顺序排列
+=====================================

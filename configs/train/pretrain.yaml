@@ -1,0 +1,17 @@
+epochs: 100
+batch_size: 256
+lr: 1e-3
+weight_decay: 0.05
+warmup_epochs: 5
+mixed_precision: true
+grad_clip: 1.0
+save_interval: 10
+resume: false
+log_interval: 100
+eval_interval: 1
+num_workers: 8
+pin_memory: true
+optimizer: "adamw"
+scheduler: "cosine"
+label_smoothing: 0.1
+seed: 42
