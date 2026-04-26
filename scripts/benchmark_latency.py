@@ -16,7 +16,7 @@ import torch
 import torch.nn as nn
 from omegaconf import OmegaConf
 
-from conceptvit.models.attnres import FullAttentionResidual
+from conceptvit.models.attnres import BlockAttentionResidual
 from conceptvit.models.engram import VisualEngram
 from conceptvit.models.experts import ExpertPool
 from conceptvit.models.kimi_linear import KimiLinearAttention
@@ -64,7 +64,7 @@ class _BenchmarkModel(nn.Module):
             use_kda=True,
         )
 
-        self.attnres = FullAttentionResidual(
+        self.attnres = BlockAttentionResidual(
             dim=getattr(m, "embed_dim", 768),
             num_blocks=4,
             num_layers=getattr(m, "depth", 12),

@@ -40,7 +40,7 @@ class PseudoQuery(nn.Module):
 
 
 class _MLP(nn.Module):
-    """Lightweight MLP used inside :class:`FullAttentionResidual`.
+    """Lightweight MLP used inside :class:`BlockAttentionResidual`.
 
     Applies a single hidden-layer feed-forward network with GELU
     activation and dropout for the residual branch ``f``.
@@ -76,28 +76,27 @@ class _MLP(nn.Module):
         return x
 
 
-class FullAttentionResidual(BaseModule):
-    r"""Full Attention Residual (AttnRes) module.
+class BlockAttentionResidual(BaseModule):
+    r"""Block Attention Residual (AttnRes) module.
 
-    Implements deep aggregation across all ViT layer outputs using
-    learnable pseudo-query matrices. In **block mode** the layers are
-    partitioned into ``num_blocks`` groups; aggregation is local within
-    each block and a summary (the raw last-layer output of the block)
-    is propagated to the next block.
+    Implements deep aggregation via block-wise cross-layer attention.
+    Layers are partitioned into ``num_blocks`` groups; aggregation is
+    local within each block and a summary (the raw last-layer output of
+    the block) is propagated to the next block. This design reduces
+    quadratic complexity compared to full cross-layer attention while
+    preserving deep feature reuse.
 
-    The progressive update rule is:
+    The progressive update rule inside a block is:
 
     .. math::
 
         h_0 &= V_0 \\
-        h_l &= h_{l-1} + f(V_l) + \sum_{i=0}^{l-1}
+        h_l &= h_{l-1} + f(V_l) + \sum_{i=b_0}^{l-1}
                \text{softmax}(h_{l-1} P_i \, V_i^{\top}) \, V_i
 
-    where :math:`V_i` is the raw output of layer :math:`i` and
-    :math:`P_i` is the :math:`i`-th :class:`PseudoQuery` matrix.
-
-    In block mode the summation index :math:`i` is restricted to the
-    same block.
+    where :math:`V_i` is the raw output of layer :math:`i`,
+    :math:`P_i` is the :math:`i`-th :class:`PseudoQuery` matrix, and
+    :math:`b_0` is the first layer index of the current block.
 
     Args:
         dim: Feature dimension :math:`D`.
@@ -217,8 +216,6 @@ class FullAttentionResidual(BaseModule):
                 f"Expected {self.num_layers} layer outputs, got {len(layers_output_list)}"
             )
 
-        # Global deep aggregation (non-block mode fallback logic is
-        # folded into a single-block path when num_blocks == 1)
         h: torch.Tensor = layers_output_list[0]
 
         for b in range(self.num_blocks):
@@ -234,7 +231,7 @@ class FullAttentionResidual(BaseModule):
         return h
 
     def get_flops(self, input_shape: tuple[int, ...]) -> int:
-        """Estimate FLOPs for a full forward pass.
+        """Estimate FLOPs for a block-wise forward pass.
 
         Args:
             input_shape: Unused; the FLOP count depends on ``num_layers``,

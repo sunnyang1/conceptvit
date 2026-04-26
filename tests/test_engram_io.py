@@ -9,6 +9,7 @@ from conceptvit.models.engram import VisualEngram
 
 def test_engram_write_query() -> None:
     """Write then query must return the previously written concept_id."""
+    torch.manual_seed(42)
     engram = VisualEngram(dim=128, vocab_size=1000, max_entries=500)
     patch_codes = torch.randn(10, 128)
     concept_ids = torch.tensor([1, 2, 3, 4, 5, 6, 7, 8, 9, 10])

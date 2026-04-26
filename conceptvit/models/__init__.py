@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from conceptvit.models.attnres import FullAttentionResidual, PseudoQuery
+from conceptvit.models.attnres import BlockAttentionResidual, PseudoQuery
 from conceptvit.models.base import BaseModule
 from conceptvit.models.engram import VisualEngram
 from conceptvit.models.experts import ExpertMLP, ExpertPool, ExpertTransformer
@@ -21,7 +21,7 @@ __all__ = [
     "HybridBlock",
     "KimiLinearAttention",
     "PseudoQuery",
-    "FullAttentionResidual",
+    "BlockAttentionResidual",
     "ConceptRouter",
     "ExpertMLP",
     "ExpertTransformer",
